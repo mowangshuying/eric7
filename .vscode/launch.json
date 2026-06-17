@@ -1,0 +1,33 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: current file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${workspaceFolder}/eric/src",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/eric/src;${env:PYTHONPATH}"
+            },
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "Eric7 IDE",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/eric/src/eric7/eric7_ide.py",
+            "args": ["--debug"],
+            "cwd": "${workspaceFolder}/eric/src",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/eric/src;${env:PYTHONPATH}"
+            },
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+# eric7 IDE Requirements
+# This file contains all required and recommended dependencies for eric7
+
+# Core PyQt6 dependencies (minimum versions required)
+PyQt6>=6.2.0
+PyQt6-QScintilla>=2.13.0
+PyQt6-WebEngine>=6.2.0
+
+# PyQt6 optional components (choose one based on your Qt version)
+# For Qt 6.8.0+:
+PyQt6-Graphs>=6.8.0
+# For Qt < 6.8.0, uncomment the following line instead:
+# PyQt6-Charts>=6.2.0
+
+# Required Python packages
+tomlkit
+asttokens
+editorconfig
+pygments
+parso
+jedi
+packaging
+cyclonedx_py
+trove_classifiers
+spdx_license_list>=3.26.0
+black>=22.6.0
+isort>=5.10.0
+coverage>=6.5.0
+semver
+pipdeptree
+watchdog>=5.0.0
+psutil
+requests
+
+# Optional but recommended packages
+docutils
+markdown
+pyyaml
+chardet
+pyenchant
+wheel
+esprima
+fido2
+pyusb>=1.2.0
+
+# Windows-specific optional packages
+pywin32>=1.0; sys_platform == "win32"
+command_runner; sys_platform == "win32"
+
+# Development tools (optional)
+qt6-applications; extra == "tools"
