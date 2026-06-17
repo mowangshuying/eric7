@@ -1,0 +1,7 @@
+#
+# Copyright (c) 2021 - 2025 Detlev Offenbach <detlev@die-offenbachs.de>
+#
+
+"""
+Package implementing a checker for import statements.
+"""

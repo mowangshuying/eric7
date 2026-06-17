@@ -1,0 +1,7 @@
+#
+# Copyright (c) 2012 - 2025 Detlev Offenbach <detlev@die-offenbachs.de>
+#
+
+"""
+Package implementing general purpose tools.
+"""
